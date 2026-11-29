@@ -1284,6 +1284,45 @@ h1,h2,h3,b,strong{color:inherit}
 }
 .totop{z-index:60!important;bottom:calc(72px + env(safe-area-inset-bottom,0px))!important;width:44px!important;height:44px!important;background:rgba(26,7,9,.95)!important;box-shadow:0 6px 18px rgba(0,0,0,.45)}
 .totop svg.ring{inset:0!important;width:100%!important;height:100%!important}
+
+/* sold products proof */
+.so-grid{display:grid;gap:14px;max-width:1100px;margin:22px auto 0}
+.so-c{position:relative;display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center;background:#EFE7E3;color:#2A1418;border-radius:24px;padding:14px;text-align:left;box-shadow:0 1px 2px rgba(0,0,0,.12),0 18px 40px -22px rgba(0,0,0,.55);transition:transform .3s}
+.so-c:hover{transform:translateY(-4px)}
+.so-ph{aspect-ratio:5/7;border-radius:18px;overflow:hidden;border:3px solid #2A1418;background:#2A1418;box-shadow:0 14px 26px -12px rgba(42,20,24,.7);animation:soF 5s ease-in-out infinite}
+.so-c:nth-child(2) .so-ph{animation-delay:-1.6s}.so-c:nth-child(3) .so-ph{animation-delay:-3.2s}
+.so-ph img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+@keyframes soF{50%{transform:translateY(-6px)}}
+.so-cov{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#F6E3DC;text-align:center;padding:8px}
+.so-cov.sa{background:linear-gradient(160deg,#8A1F2C,#3A0B12)}
+.so-cov.sr{background:linear-gradient(160deg,#2A1418,#6E1622)}
+.so-cov small{font-size:11px;font-weight:700;letter-spacing:.04em;opacity:.9}
+.so-al{font-size:30px;line-height:1.2;direction:rtl}
+.so-cov svg{width:46px;height:46px}
+.so-tag{font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#8A1F2C;line-height:1.3}
+.so-c h3{font-size:20px;line-height:1.15;margin:3px 0 6px;color:#2A1418!important;font-style:normal}
+.so-n{display:flex;align-items:baseline;gap:6px}
+.so-n i{font-style:normal;font-size:24px;color:#8A1F2C;font-weight:700}
+.so-n b{font-family:var(--display);font-size:44px;line-height:1;color:#6E1622;font-weight:700}
+.so-n span{font-size:13px;line-height:1.25;color:#76524F}
+.so-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.so-chips span{font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:99px;background:#fff;color:#6E1622;box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.so-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.so-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:99px;background:#6E1622;color:#fff!important;font-weight:700;font-size:13.5px;text-decoration:none}
+.so-btn.alt{background:transparent;color:#6E1622!important;box-shadow:inset 0 0 0 1.5px #6E1622}
+.so-btn .ar{display:inline-block;animation:soA 1.6s ease-in-out infinite}
+@keyframes soA{50%{transform:translateX(4px)}}
+.so-badge{display:inline-block;margin-bottom:6px;font-size:11px;font-weight:800;padding:4px 10px;border-radius:99px;background:#6E1622;color:#fff;animation:soP 2.2s ease-in-out infinite}
+@keyframes soP{50%{box-shadow:0 0 0 7px rgba(110,22,34,.15)}}
+.so-sub{margin-top:36px}.so-sub h3{font-size:clamp(26px,6.4vw,36px);font-style:italic;line-height:1.1}.so-sub h3 em{color:var(--moss)}
+.so-mq{overflow:hidden;margin:14px -18px 0}
+.so-mq-in{display:flex;gap:12px;width:max-content;padding:6px 18px;animation:mq 46s linear infinite}
+.so-mq figure{margin:0;flex:0 0 auto;background:#EFE7E3;border-radius:16px;padding:6px 6px 8px;box-shadow:0 10px 24px -12px rgba(0,0,0,.6)}
+.so-mq img{display:block;height:170px;width:auto;border-radius:11px}
+.so-mq figcaption{margin-top:6px;font-size:11.5px;font-weight:700;color:#6E1622;text-align:center}
+.so-note{margin:10px 0 0;font-size:12.5px;color:var(--muted);text-align:center}
+@media (min-width:760px){.so-grid{grid-template-columns:repeat(3,1fr)}.so-c{grid-template-columns:1fr;padding:18px;align-content:start}.so-ph{width:58%;margin:0 auto 4px}}
+@media (prefers-reduced-motion:reduce){.so-ph,.so-btn .ar,.so-badge,.so-mq-in{animation:none}}
 </style>
 </head>
 <body>
@@ -1328,6 +1367,47 @@ h1,h2,h3,b,strong{color:inherit}
       <div class="hs" data-i="2"><span class="md"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><div><b data-t="hs3"></b><span data-t="hs3p"></span></div></div>
     </div>
   </div>
+
+  <section id="sold">
+    <div class="gh rv"><span class="ghost" aria-hidden="true" data-t="soG"></span><h2 data-t="soH"></h2></div>
+    <p class="lead rv" data-t="soP"></p>
+    <div class="so-grid">
+      <article class="so-c rv">
+        <div class="so-ph"><img src="nur-site/obvodka.jpg" alt="Нур Арабик — экран урока" decoding="async"></div>
+        <div class="so-tx">
+          <div class="so-tag" data-t="so1t"></div>
+          <h3>Нур Арабик</h3>
+          <div class="so-n"><i>≈</i><b data-count="50">0</b><span data-t="so1n"></span></div>
+          <div class="so-chips"><span data-t="so1a"></span><span data-t="so1b"></span><span data-t="so1c"></span></div>
+          <div class="so-btns"><a class="so-btn" href="https://nurarabik.pages.dev/" target="_blank" rel="noopener"><span data-t="soOpen"></span> <span class="ar">→</span></a><a class="so-btn alt" href="https://nurarabik.pages.dev/game/" target="_blank" rel="noopener" data-t="so1g"></a></div>
+        </div>
+      </article>
+      <article class="so-c rv">
+        <div class="so-ph"><div class="so-cov sa"><span class="so-al" lang="ar">أ ب ت</span><small>Алфавит дома</small></div></div>
+        <div class="so-tx">
+          <div class="so-tag" data-t="so2t"></div>
+          <h3>Арабский алфавит дома</h3>
+          <div class="so-n"><i>≈</i><b data-count="30">0</b><span data-t="so2n"></span></div>
+          <div class="so-btns"><a class="so-btn" href="https://alifba-fe4.pages.dev/" target="_blank" rel="noopener"><span data-t="soOpen"></span> <span class="ar">→</span></a></div>
+        </div>
+      </article>
+      <article class="so-c rv">
+        <div class="so-ph"><div class="so-cov sr"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M30 6a18 18 0 1 0 12 30A15 15 0 0 1 30 6z" fill="#F6E3DC"/><path d="M37 13l1.2 3.3 3.3 1.2-3.3 1.2L37 22l-1.2-3.3-3.3-1.2 3.3-1.2z" fill="#F6E3DC"/></svg><small>Мой Рамадан</small></div></div>
+        <div class="so-tx">
+          <span class="so-badge" data-t="so3b"></span>
+          <div class="so-tag" data-t="so3t"></div>
+          <h3>Мой Рамадан</h3>
+          <div class="so-n"><b data-count="30" id="soDays">0</b><span data-t="so3n"></span></div>
+          <div class="so-btns"><a class="so-btn" href="https://treker-dsi.pages.dev/" target="_blank" rel="noopener"><span data-t="soOpen"></span> <span class="ar">→</span></a></div>
+        </div>
+      </article>
+    </div>
+    <script>(function(){var d=Math.max(0,Math.ceil((new Date("2027-01-01T00:00:00+05:00")-Date.now())/864e5));document.getElementById("soDays").dataset.count=d})()</script>
+    <div class="gh so-sub rv"><h3 data-t="soRH"></h3></div>
+    <div class="so-mq"><div class="so-mq-in" id="soMq"></div></div>
+    <p class="so-note" data-t="soRN"></p>
+    <div class="chat" id="buyChat"></div>
+  </section>
 
   <section id="myth">
     <div class="gh rv"><span class="ghost" aria-hidden="true" data-t="myG"></span><h2 data-t="myH"></h2></div>
@@ -1626,7 +1706,7 @@ const T={
   waMentor:"Сәлеметсіз бе! Motion Sites обучениесіне «Менімен бірге» тарифімен (19 900 ₸) жазылғым келеді.",
   waFree:"Сәлеметсіз бе! «Анимациялы веб-гайд» тегін сабағын алғым келеді.",
   waQ:"Сәлеметсіз бе! Motion Sites курсы туралы сұрағым бар."},
- ru:{endP:"Остались вопросы — напишите мне.",rfBtn:"Получить реквизиты",rfB:"Банк для перевода",rfC:"Страна",rfP:"Выберите страну — покажу, как оплатить.",rfH:"Из других стран",mxOffS:"от PDF до чат-ботов + обратная связь",mxOnS:"учат только мини-приложениям",endH:"Готовы начать обучение?",seats1:"Места ограничены",mxOn:"Другие курсы",mxOff:"Motion Sites · поток 2",mxFrom1:"от ",mxFrom2:"",mxMe:"Motion Sites · поток 1",m1a:"Похожие обучения на рынке",m1b:"Поток 1",m1bp:"от 9 900 ₸",m1n:"На следующем потоке цена вырастет.",stH:"Сколько бы стоило <em>заказать?</em>",stL:"Лендинг",stG:"Анимированный гайд",stA:"Мини-приложение",stS:"Сайт",stLp:"от 30 000 ₸",stGp:"от 5 000 ₸",stAp:"от 5 000 ₸",stSp:"от 50 000 ₸",vsA:"На заказ",vsAp:"от 90 000 ₸",vsB:"В обучении",vsBp:"от 9 900 ₸",stP:"И не один раз — делаете сами сколько угодно.",nowH:"Почему именно сейчас?",now1:"Направление только начинается",now2:"У многих бизнесов ещё нет сайта",now3:"Кто начал раньше — впереди",meProof:"Мой курс <b>Nur Arabic</b> прошли около 30 маленьких учеников — без активной рекламы, через сайт.",meEnd:"Начнём вместе?",hotNote:"Места ограничены",meEye:"Давайте знакомиться",meH:"Путь, который начался <em>с телефона и ИИ</em>",ab1:"Мой первый шаг в этой сфере начался с <mark class=\"hl\">создания своего онлайн-курса</mark>.",ab2:"Чтобы воплотить идеи, я изучала возможности ИИ и разные инструменты. В итоге <mark class=\"hl\"><a class=\"il\" href=\"https://nur-arabik.netlify.app\" target=\"_blank\" rel=\"noopener\">курс Nur Arabic</a> для детей, 3D-материалы, <a class=\"il\" href=\"https://nur-arabik-game.netlify.app\" target=\"_blank\" rel=\"noopener\">интерактивные игры</a> и <a class=\"il\" href=\"https://nur-arabik.netlify.app\" target=\"_blank\" rel=\"noopener\">сайт</a></mark> я <span class=\"shim\">сделала сама</span>.",ab3:"Самое интересное — я начала этот путь <mark class=\"hl\">обычной мамой, сидя дома с ребёнком</mark>, с одним <span class=\"glow\">телефоном</span> в руках.",ab4:"Сегодня с помощью ИИ я делаю <span class=\"rot\" data-w=\"сайты|анимированные веб-гайды|мини-приложения|онлайн-продукты\">сайты</span>.",ab5:"Первый проект стал для меня не просто опытом, а <span class=\"ul\">началом новых возможностей</span>.",ab6:"Постоянный поиск, новые знания и проверка их на практике — неотъемлемая часть моей работы. Я не ограничиваюсь обучением: глубже разбираюсь в возможностях каждого инструмента и ищу путь к качественному результату.",ab7:"Сейчас я делюсь этим опытом и <a class=\"il\" href=\"#course\">просто и понятно учу тех</a>, кто хочет превратить свою идею в онлайн-продукт.",moreBtn:"Подробнее",moreLess:"Скрыть",mlSite:"сайт",mlGame:"игра",mission:"Моя главная цель — сделать технологии не сложной вещью, а <span class=\"ul\">возможностью</span>, которая помогает каждому воплотить свою идею.",
+ ru:{soG:"Продажи",soH:"Это не теория — <em>мои продукты уже продаются</em>",soP:"Всё это я сделала сама с помощью ИИ — и люди уже покупают.",soOpen:"Открыть",so1t:"Курс арабского алфавита для детей",so1n:"детей проходят курс",so1a:"сайт",so1b:"игра",so1c:"бот — сделала сама с ИИ",so1g:"Игра",so2t:"Мини-приложение для родителей",so2n:"покупателей",so3t:"Планер для женщин",so3b:"Предзаказ",so3n:"дней до старта продаж — открываю в январе",soRH:"Чеки и сообщения <em>покупателей</em>",soRN:"Имена и телефоны покупателей скрыты.",endP:"Остались вопросы — напишите мне.",rfBtn:"Получить реквизиты",rfB:"Банк для перевода",rfC:"Страна",rfP:"Выберите страну — покажу, как оплатить.",rfH:"Из других стран",mxOffS:"от PDF до чат-ботов + обратная связь",mxOnS:"учат только мини-приложениям",endH:"Готовы начать обучение?",seats1:"Места ограничены",mxOn:"Другие курсы",mxOff:"Motion Sites · поток 2",mxFrom1:"от ",mxFrom2:"",mxMe:"Motion Sites · поток 1",m1a:"Похожие обучения на рынке",m1b:"Поток 1",m1bp:"от 9 900 ₸",m1n:"На следующем потоке цена вырастет.",stH:"Сколько бы стоило <em>заказать?</em>",stL:"Лендинг",stG:"Анимированный гайд",stA:"Мини-приложение",stS:"Сайт",stLp:"от 30 000 ₸",stGp:"от 5 000 ₸",stAp:"от 5 000 ₸",stSp:"от 50 000 ₸",vsA:"На заказ",vsAp:"от 90 000 ₸",vsB:"В обучении",vsBp:"от 9 900 ₸",stP:"И не один раз — делаете сами сколько угодно.",nowH:"Почему именно сейчас?",now1:"Направление только начинается",now2:"У многих бизнесов ещё нет сайта",now3:"Кто начал раньше — впереди",meProof:"Мой курс <b>Nur Arabic</b> проходят около 50 маленьких учеников — без активной рекламы, через сайт.",meEnd:"Начнём вместе?",hotNote:"Места ограничены",meEye:"Давайте знакомиться",meH:"Путь, который начался <em>с телефона и ИИ</em>",ab1:"Мой первый шаг в этой сфере начался с <mark class=\"hl\">создания своего онлайн-курса</mark>.",ab2:"Чтобы воплотить идеи, я изучала возможности ИИ и разные инструменты. В итоге <mark class=\"hl\"><a class=\"il\" href=\"https://nur-arabik.netlify.app\" target=\"_blank\" rel=\"noopener\">курс Nur Arabic</a> для детей, 3D-материалы, <a class=\"il\" href=\"https://nur-arabik-game.netlify.app\" target=\"_blank\" rel=\"noopener\">интерактивные игры</a> и <a class=\"il\" href=\"https://nur-arabik.netlify.app\" target=\"_blank\" rel=\"noopener\">сайт</a></mark> я <span class=\"shim\">сделала сама</span>.",ab3:"Самое интересное — я начала этот путь <mark class=\"hl\">обычной мамой, сидя дома с ребёнком</mark>, с одним <span class=\"glow\">телефоном</span> в руках.",ab4:"Сегодня с помощью ИИ я делаю <span class=\"rot\" data-w=\"сайты|анимированные веб-гайды|мини-приложения|онлайн-продукты\">сайты</span>.",ab5:"Первый проект стал для меня не просто опытом, а <span class=\"ul\">началом новых возможностей</span>.",ab6:"Постоянный поиск, новые знания и проверка их на практике — неотъемлемая часть моей работы. Я не ограничиваюсь обучением: глубже разбираюсь в возможностях каждого инструмента и ищу путь к качественному результату.",ab7:"Сейчас я делюсь этим опытом и <a class=\"il\" href=\"#course\">просто и понятно учу тех</a>, кто хочет превратить свою идею в онлайн-продукт.",moreBtn:"Подробнее",moreLess:"Скрыть",mlSite:"сайт",mlGame:"игра",mission:"Моя главная цель — сделать технологии не сложной вещью, а <span class=\"ul\">возможностью</span>, которая помогает каждому воплотить свою идею.",
   tgSub:"Все бесплатные уроки в одном месте",payH:"Оплата",payP:"Из Казахстана — через Kaspi. Сумма: <b>4 990 ₽ в тенге по курсу на день оплаты</b>. Затем отправьте чек мне в WhatsApp.",payBtn:"Оплатить через Kaspi",checkBtn:"Отправить чек в WhatsApp",payNote:"После получения чека я открою доступ к обучению.",
   waCheck:"Здравствуйте! Я оплатил(а) обучение Motion Sites (поток 2) через Kaspi, отправляю чек.\nИмя: ",
   myG:"Миф",myH:"Не так, как <em>вы думаете</em>",myP:"Многие думают, что ИИ — это сложно. На деле — нет. Нажмите на карточку.",myth:"Думают",real:"На самом деле",
@@ -2066,6 +2146,17 @@ const SW=[
  {t:"Афиша «Подготовка к школе»",s:"Реклама для набора учеников",b:"Реклама",p:["school"]},
  {t:"Реклама подписки ChatGPT Plus",s:"Пост для продаж",b:"Реклама",p:["gpt"]}];
 const sI=k=>"st/"+k+".jpg";
+const BUY=[
+ {r:"Мама ученицы",t:"Вчера моя дочка 2 буквы выучила. <mark>Ей очень понравилось</mark>"},
+ {r:"Мама ученика",t:"Очень интересные уроки. <mark>Ребёнок счастлив</mark>"},
+ {me:1,t:"Машаллах 🤍 Сколько ребёнку?"},
+ {r:"Мама ученика",t:"4 года. Ему больше <mark>игры зашли</mark> 😆"},
+ {r:"Мама ученика",t:"Пока ему очень интересно. Ин ша Аллах дам ещё обратную связь, когда пройдём все буквы"},
+ {r:"Мама ученицы, 3 года",t:"Пока вижу её интерес"},
+ {r:"Покупательница",t:"Амин ❤️ Спасибо вам за такие уроки"},
+ {r:"Покупательница",t:"Это всё и ваша заслуга. Пусть Аллах подарит процветание вашей работе 🤲"},
+ {me:1,t:"Аминь 🤍"}
+];
 const REV=[
  {r:"Мама · тетрадь в дорогу для дочки",t:"Я сделала книжку с заданиями в дорогу дочке. Знала, что есть GPT, но что он может <mark>такие файлы создавать</mark> — не знала. Для мам с детьми это находка: задания, презентации для школы. <mark>Для меня это было открытием.</mark>"},
  {r:"Мама · тетрадь по арабским буквам",t:"Раньше пользовалась ChatGPT, но не знала о Claude. И не думала, что с помощью этих приложений <mark>можно создавать интерактивные игры, сайты, чат-боты</mark>. После первого урока сделала для своих детей рабочую тетрадь в PDF по арабским буквам. <mark>Очень жду следующих уроков!</mark>"},
@@ -2100,12 +2191,13 @@ const REV=[
   const f=t=>{const k=Math.min(1,(t-t0)/1400),v=Math.round(n*(1-Math.pow(1-k,3)));b.textContent=v+(k===1&&b.dataset.plus?"+":"");if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.6});
  document.querySelectorAll(".st-stats b").forEach(b=>so.observe(b));
  /* chats: typing then bubble, one by one */
- function chat(el){if(!el)return;let started=false;
-  const run=()=>{let i=0;const next=()=>{if(i>=REV.length)return;const m=REV[i++];const ty=document.createElement("div");ty.className="typing"+(m.me?" me":"");ty.innerHTML="<i></i><i></i><i></i>";el.appendChild(ty);
+ function chat(el,R=REV){if(!el)return;let started=false;
+  const run=()=>{let i=0;const next=()=>{if(i>=R.length)return;const m=R[i++];const ty=document.createElement("div");ty.className="typing"+(m.me?" me":"");ty.innerHTML="<i></i><i></i><i></i>";el.appendChild(ty);
     setTimeout(()=>{ty.remove();const b=document.createElement("div");b.className="bub"+(m.me?" me":"");b.innerHTML=(m.me?"<small>Анар</small>":`<small>${m.r}</small>`)+`<p>${m.t}</p>`;el.appendChild(b);requestAnimationFrame(()=>requestAnimationFrame(()=>b.classList.add("in")));setTimeout(next,450)},750)};next()};
-  if(matchMedia("(prefers-reduced-motion:reduce)").matches){el.innerHTML=REV.map(m=>`<div class="bub in${m.me?" me":""}"><small>${m.me?"Анар":m.r}</small><p>${m.t}</p></div>`).join("");return}
+  if(matchMedia("(prefers-reduced-motion:reduce)").matches){el.innerHTML=R.map(m=>`<div class="bub in${m.me?" me":""}"><small>${m.me?"Анар":m.r}</small><p>${m.t}</p></div>`).join("");return}
   new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting&&!started){started=true;o.disconnect();run()}}),{threshold:.2}).observe(el)}
- chat($("chat1"));chat($("chat2"));
+ chat($("chat1"));chat($("chat2"));chat($("buyChat"),BUY);
+ const sq=$("soMq");if(sq){const P=[[1,"23 ноября · чек"],[2,"23 ноября · доступ открыт"],[3,"14 ноября · Нур Арабик"],[4,"7 ноября · Нур Арабик"],[5,"чек · Нур Арабик"],[6,"заявка из России"]];const h=P.map(([n,c])=>`<figure><img src="img/pay-${n}.jpg" alt="" width="360"><figcaption>${c}</figcaption></figure>`).join("");sq.innerHTML=h+`<div style="display:contents" aria-hidden="true">${h}</div>`}
  /* home marquee */
  const mq=$("stMq");if(mq){const ks=["ingush","jamal-0","mim-1","balk-1","book-2","trip-1","school","cards-1","balk-2","gpt","jamal-1"];const h=ks.map(k=>`<img src="${sI(k)}" alt="">`).join("");mq.innerHTML=h+h}
 }
