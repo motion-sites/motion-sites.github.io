@@ -1165,7 +1165,7 @@ h1,h2,h3,b,strong{color:inherit}
 .st-bd{position:absolute;top:10px;left:10px;z-index:3;background:rgba(26,7,9,.82);color:var(--glow);font-size:11px;font-weight:700;padding:5px 9px;border-radius:99px}
 .st-c h3{margin:12px 2px 2px;font-size:15px;line-height:1.25}
 .st-c small{display:block;margin:0 2px;color:var(--muted);font-size:12.5px}
-.st-c q{display:block;margin:8px 2px 0;font-size:13px;color:var(--glow);font-style:italic}
+.st-c q{quotes:none;display:block;margin:8px 2px 0;font-size:13px;color:var(--glow);font-style:italic}
 .st-note{text-align:center;color:var(--muted);font-size:13px;margin-top:8px}
 /* lightbox */
 .lb{position:fixed;inset:0;z-index:200;background:rgba(14,3,5,.94);display:none;flex-direction:column;backdrop-filter:blur(8px)}
@@ -1464,7 +1464,7 @@ h1,h2,h3,b,strong{color:inherit}
     <p class="lead rv">Курс ещё идёт — а это только начало.</p>
     <div class="st-stats rv">
       <div><b data-n="1">0</b><span>поток учениц</span></div>
-      <div><b data-n="11">0</b><span>готовых работ</span></div>
+      <div><b data-n="12">0</b><span>готовых работ</span></div>
       <div><b data-n="46">0</b><span>карточек в одной работе</span></div>
     </div>
     <div class="st-grid" id="stGrid"></div>
@@ -2137,6 +2137,7 @@ function drawRf(){const c=$("rfCountry"),b=$("rfBank"),a=$("rfSend");if(!c)retur
 drawRf();
 /* ---- students works ---- */
 const SW=[
+ {t:"Чек-лист расхламления по методу Мари Кондо",s:"Интерактивный: отметки, прогресс в процентах",b:"▶ Мини-приложение",p:["checklist"],v:"checklist",q:"«Уже радуюсь, что что-то получается»"},
  {t:"Интерактивный урок «Природа или дело рук человека?»",s:"Для 2 класса · задания, тест и баллы",b:"▶ Игра-урок",p:["lesson-nature"],v:"lesson-nature",q:"«Так классно получилось»"},
  {t:"Сказка-книжка для сына",s:"Своя сказка с картинками · 11 страниц",b:"Книжка",p:["book-1","book-2","book-3"],n:"Имя ребёнка скрыто"},
  {t:"Прописи «Учимся помнить о Всевышнем»",s:"Для сына · «Аллах», «Бисмиллях», «Альхамдулиллях»",b:"PDF",p:["pr-1","pr-2","pr-3","pr-4","pr-5"],n:"Имя ребёнка скрыто"},
